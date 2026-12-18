@@ -45,7 +45,7 @@ Os dados são utilizados para praticar a criação de objetos e sua apresentaç�
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/Chaveboyy/desenvolvimento_flutter.git
+git clone https://github.com/kauanck/desenvolvimento_flutter.git
 ```
 
 ### 2. Entrar na pasta do projeto
